@@ -11,10 +11,8 @@
 
 
 
-  
 
-
-<html class="theme-next gemini use-motion" lang="en">
+<html class="theme-next gemini" lang="en">
 <head><meta name="generator" content="Hexo 3.9.0">
   <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -52,10 +50,6 @@
 
 
 
-  
-  
-  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css">
-
 
 
 
@@ -87,11 +81,11 @@
     scheme: 'Gemini',
     version: '6.3.0',
     sidebar: {"position":"left","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
-    fancybox: true,
-    fastclick: true,
+    fancybox: false,
+    fastclick: false,
     lazyload: false,
     tabs: true,
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    motion: {"enable":false,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
     algolia: {
       applicationID: '',
       apiKey: '',
@@ -122,7 +116,7 @@
 <meta property="og:description" content="錯誤程式自動寄送Email時發生錯誤：SMTP 伺服器需要安全連接，或用戶端未經驗證。伺服器回應為: 5.5.1 Authentication Required.">
 <meta property="og:locale" content="en">
 <meta property="og:image" content="https://www.paddingleft.com/2017/03/24/csharp-send-email-551-authentication-required/setting-location.jpg">
-<meta property="og:updated_time" content="2026-12-31T10:03:31.740Z">
+<meta property="og:updated_time" content="2027-01-01T15:25:12.188Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Gmail sending error 5.5.1 Authentication Required.">
 <meta name="twitter:description" content="錯誤程式自動寄送Email時發生錯誤：SMTP 伺服器需要安全連接，或用戶端未經驗證。伺服器回應為: 5.5.1 Authentication Required.">
@@ -166,15 +160,6 @@
 
 
 
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-93986058-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-93986058-1');
-</script>
 
 
 
@@ -407,7 +392,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -453,7 +438,7 @@
       
         <h2 id="錯誤"><a href="#錯誤" class="headerlink" title="錯誤"></a>錯誤</h2><p>程式自動寄送Email時發生錯誤：<br><code>SMTP 伺服器需要安全連接，或用戶端未經驗證。伺服器回應為: 5.5.1 Authentication Required.</code><br><a id="more"></a></p>
 <h2 id="原因"><a href="#原因" class="headerlink" title="原因"></a>原因</h2><p>Gmail權限預設不讓不明程式發送EMAIL，需到Google設定自己的電子郵件允許一般應用程式使用</p>
-<h2 id="解決方法"><a href="#解決方法" class="headerlink" title="解決方法"></a>解決方法</h2><p>登入Google→至<a href="https://myaccount.google.com/security" target="_blank" rel="noopener">Google帳號設定頁面</a>→已連結的網站與應用程式-&gt;允許安全性較低的應用程式→啟用<br><img src="/2017/03/24/csharp-send-email-551-authentication-required/setting-location.jpg"></p>
+<h2 id="解決方法"><a href="#解決方法" class="headerlink" title="解決方法"></a>解決方法</h2><p>登入Google→至<a href="https://myaccount.google.com/security" target="_blank" rel="noopener">Google帳號設定頁面</a>→已連結的網站與應用程式-&gt;允許安全性較低的應用程式→啟用<br><img src="/2017/03/24/csharp-send-email-551-authentication-required/setting-location.jpg" loading="lazy" decoding="async"></p>
 <h2 id="程式碼參考"><a href="#程式碼參考" class="headerlink" title="程式碼參考"></a>程式碼參考</h2><p><a href="/2014/11/02/CSharp-SMTP-Email/">C# SMTP Sending Email</a></p>
 
       
@@ -1220,7 +1205,7 @@
 
     <footer id="footer" class="footer">
       <div class="footer-inner">
-        <div class="copyright">&copy; <span itemprop="copyrightYear">2026</span>
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2027</span>
   <span class="with-love" id="animate">
     <i class="fa fa-user"></i>
   </span>
@@ -1275,17 +1260,6 @@
 
   
 
-<script type="text/javascript">
-  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
-    window.Promise = null;
-  }
-</script>
-
-
-
-
-
-  
 
 
 
@@ -1294,7 +1268,7 @@
 
 
 
-  
+
 
 
 
@@ -1312,36 +1286,15 @@
 
   
   
-    <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+    <script defer type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
   
 
 
   
 
 
-  <script type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/motion.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
 
 
@@ -1349,22 +1302,22 @@
   
 
 
-  <script type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
-
-
-
-  
-  <script type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
-<script type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
 
 
 
   
+  <script defer type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
+<script defer type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
 
 
-  <script type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
+
+  
+
+
+  <script defer type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
 
 
 
@@ -1433,6 +1386,7 @@
   
 
   <script type="text/javascript">
+    window.addEventListener('DOMContentLoaded', function() {
     // Popup Window;
     var isfetched = false;
     var isXml = true;
@@ -1794,6 +1748,7 @@
         }
       }
     })();
+    });
   </script>
 
 

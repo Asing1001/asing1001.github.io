@@ -11,10 +11,8 @@
 
 
 
-  
 
-
-<html class="theme-next gemini use-motion" lang="en">
+<html class="theme-next gemini" lang="en">
 <head><meta name="generator" content="Hexo 3.9.0">
   <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -52,10 +50,6 @@
 
 
 
-  
-  
-  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css">
-
 
 
 
@@ -87,11 +81,11 @@
     scheme: 'Gemini',
     version: '6.3.0',
     sidebar: {"position":"left","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
-    fancybox: true,
-    fastclick: true,
+    fancybox: false,
+    fastclick: false,
     lazyload: false,
     tabs: true,
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    motion: {"enable":false,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
     algolia: {
       applicationID: '',
       apiKey: '',
@@ -125,7 +119,7 @@
 <meta property="og:image" content="https://github.com/Asing1001/system-diagrams/blob/master/CMS.jpg?raw=true">
 <meta property="og:image" content="https://github.com/Asing1001/system-diagrams/blob/master/universiade-ticket.jpg?raw=true">
 <meta property="og:image" content="https://github.com/Asing1001/system-diagrams/blob/master/mvrater.jpg?raw=true">
-<meta property="og:updated_time" content="2026-12-31T10:03:31.784Z">
+<meta property="og:updated_time" content="2027-01-01T15:25:12.223Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Resume">
 <meta name="twitter:description" content="Sing Ming ChenEmail : sing@paddingleft.comPhone : (+886)910128813 Career Summary 5 years’ experience in web development, specialized in frontend Full stack skills including NodeJS, C#, .NET, GraphQL,">
@@ -169,15 +163,6 @@
 
 
 
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-93986058-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-93986058-1');
-</script>
 
 
 
@@ -420,19 +405,19 @@
 <li>Introduce Service Worker - Reduce 50% page loading time by caching response from CMS/CDN</li>
 <li>Angular template cache - Reduce 30% request by compressing AngularJS templates with webpack</li>
 <li>Use .woff/.woff2 font file - Replace .ttf/.eot with smaller and browser-supported font file, reduce 50% sizing</li>
-<li>Centralize cache - Reduce 95% server start time and 90% read query by centralizing application cache into Redis<br><img src="https://raw.githubusercontent.com/Asing1001/system-diagrams/master/centralized-cache.jpg" alt></li>
+<li>Centralize cache - Reduce 95% server start time and 90% read query by centralizing application cache into Redis<br><img src="https://raw.githubusercontent.com/Asing1001/system-diagrams/master/centralized-cache.jpg" alt loading="lazy" decoding="async"></li>
 </ul>
 </li>
 </ul>
 <p>SEO enhancement - seo crawler &amp; prerender</p>
 <ul>
 <li>Role: Project owner, System Analysis, Developer</li>
-<li>Solution: Help search engines index Ajax contents by making snapshot of our pages<br><img src="https://github.com/Asing1001/system-diagrams/blob/master/seo-crawler-prerender.jpg?raw=true" alt></li>
+<li>Solution: Help search engines index Ajax contents by making snapshot of our pages<br><img src="https://github.com/Asing1001/system-diagrams/blob/master/seo-crawler-prerender.jpg?raw=true" alt loading="lazy" decoding="async"></li>
 </ul>
 <p>No Downtime Deployment Mechanism  </p>
 <ul>
 <li>Role: System Analysis, Developer</li>
-<li>Features: Allow deployments can be tested before open to public and without downtime<br><img src="https://user-images.githubusercontent.com/6785698/71785538-a5239e00-303b-11ea-87ef-99c03f5bc790.png" alt></li>
+<li>Features: Allow deployments can be tested before open to public and without downtime<br><img src="https://user-images.githubusercontent.com/6785698/71785538-a5239e00-303b-11ea-87ef-99c03f5bc790.png" alt loading="lazy" decoding="async"></li>
 </ul>
 <p>Realtime messaging system</p>
 <ul>
@@ -445,7 +430,7 @@
 <li>Solution:<ul>
 <li>Support custom RWD layout in CMS with dynamic bootstrap settings    </li>
 <li>Provide dynamic widgets with AngularJS directive</li>
-<li>Provide region-language localized content to consumers<br><img src="https://github.com/Asing1001/system-diagrams/blob/master/CMS.jpg?raw=true" alt></li>
+<li>Provide region-language localized content to consumers<br><img src="https://github.com/Asing1001/system-diagrams/blob/master/CMS.jpg?raw=true" alt loading="lazy" decoding="async"></li>
 </ul>
 </li>
 </ul>
@@ -458,13 +443,13 @@
 <li>Role: Major contributor</li>
 <li>Purpose: Help people buy Universiade tickets easily by crawling official site and re-design</li>
 <li>Feature: 120+ Github Stars, 10+ News report, 5k buy action, 100k pageview in one week</li>
-<li>Reference news: <a href="https://buzzorange.com/techorange/2017/08/23/universiade-ticket-checker-app/" target="_blank" rel="noopener">https://buzzorange.com/techorange/2017/08/23/universiade-ticket-checker-app/</a><br><img src="https://github.com/Asing1001/system-diagrams/blob/master/universiade-ticket.jpg?raw=true" alt></li>
+<li>Reference news: <a href="https://buzzorange.com/techorange/2017/08/23/universiade-ticket-checker-app/" target="_blank" rel="noopener">https://buzzorange.com/techorange/2017/08/23/universiade-ticket-checker-app/</a><br><img src="https://github.com/Asing1001/system-diagrams/blob/master/universiade-ticket.jpg?raw=true" alt loading="lazy" decoding="async"></li>
 </ul>
 <p><a href="https://www.mvrater.com/" target="_blank" rel="noopener">MovieRater</a> - <a href="https://github.com/Asing1001/movieRater.React" target="_blank" rel="noopener">https://github.com/Asing1001/movieRater.React</a></p>
 <ul>
 <li>Role: Major contributor</li>
 <li>Purpose: To help people find movie’s rating and comments easier</li>
-<li>Feature: Built by ReactJS, Typescript, GraphQL, NodeJS, MongoDB, Heroku<br><img src="https://github.com/Asing1001/system-diagrams/blob/master/mvrater.jpg?raw=true" alt></li>
+<li>Feature: Built by ReactJS, Typescript, GraphQL, NodeJS, MongoDB, Heroku<br><img src="https://github.com/Asing1001/system-diagrams/blob/master/mvrater.jpg?raw=true" alt loading="lazy" decoding="async"></li>
 </ul>
 <p><a href="http://wecarestore.azurewebsites.net/" target="_blank" rel="noopener">MVCshopping mall</a> -  <a href="https://github.com/Asing1001/MVCShoppingMall" target="_blank" rel="noopener">https://github.com/Asing1001/MVCShoppingMall</a></p>
 <ul>
@@ -1159,7 +1144,7 @@
 
     <footer id="footer" class="footer">
       <div class="footer-inner">
-        <div class="copyright">&copy; <span itemprop="copyrightYear">2026</span>
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2027</span>
   <span class="with-love" id="animate">
     <i class="fa fa-user"></i>
   </span>
@@ -1214,17 +1199,6 @@
 
   
 
-<script type="text/javascript">
-  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
-    window.Promise = null;
-  }
-</script>
-
-
-
-
-
-  
 
 
 
@@ -1233,7 +1207,7 @@
 
 
 
-  
+
 
 
 
@@ -1251,36 +1225,15 @@
 
   
   
-    <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+    <script defer type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
   
 
 
   
 
 
-  <script type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/motion.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
 
 
@@ -1288,22 +1241,22 @@
   
 
 
-  <script type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
-
-
-
-  
-  <script type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
-<script type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
 
 
 
   
+  <script defer type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
+<script defer type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
 
 
-  <script type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
+
+  
+
+
+  <script defer type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
 
 
 
@@ -1341,6 +1294,7 @@
   
 
   <script type="text/javascript">
+    window.addEventListener('DOMContentLoaded', function() {
     // Popup Window;
     var isfetched = false;
     var isXml = true;
@@ -1702,6 +1656,7 @@
         }
       }
     })();
+    });
   </script>
 
 

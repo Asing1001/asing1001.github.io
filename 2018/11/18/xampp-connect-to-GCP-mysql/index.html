@@ -11,10 +11,8 @@
 
 
 
-  
 
-
-<html class="theme-next gemini use-motion" lang="en">
+<html class="theme-next gemini" lang="en">
 <head><meta name="generator" content="Hexo 3.9.0">
   <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -52,10 +50,6 @@
 
 
 
-  
-  
-  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css">
-
 
 
 
@@ -87,11 +81,11 @@
     scheme: 'Gemini',
     version: '6.3.0',
     sidebar: {"position":"left","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
-    fancybox: true,
-    fastclick: true,
+    fancybox: false,
+    fastclick: false,
     lazyload: false,
     tabs: true,
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    motion: {"enable":false,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
     algolia: {
       applicationID: '',
       apiKey: '',
@@ -127,7 +121,7 @@
 <meta property="og:image" content="https://www.paddingleft.com/2018/11/18/xampp-connect-to-GCP-mysql/xampp.png">
 <meta property="og:image" content="https://www.paddingleft.com/2018/11/18/xampp-connect-to-GCP-mysql/add-network.png">
 <meta property="og:image" content="https://www.paddingleft.com/2018/11/18/xampp-connect-to-GCP-mysql/phpadmin.png">
-<meta property="og:updated_time" content="2026-12-31T10:03:31.750Z">
+<meta property="og:updated_time" content="2027-01-01T15:25:12.195Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Connect to GCP MySQL through XAMPP">
 <meta name="twitter:description" content="BackgroundXAMPP is the most popular PHP development environment including a great GUI - phpMyAdmin, I would like to connect it to a cloud MySQL DB - Google Cloud Platform MySQL. Requirement XAMPP inst">
@@ -171,15 +165,6 @@
 
 
 
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-93986058-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-93986058-1');
-</script>
 
 
 
@@ -412,7 +397,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -464,12 +449,12 @@
 <a id="more"></a>
 <h2 id="Solution-steps"><a href="#Solution-steps" class="headerlink" title="Solution steps"></a>Solution steps</h2><ol>
 <li>Go to <a href="https://console.cloud.google.com" target="_blank" rel="noopener">Google Cloud Platform (GCP)</a></li>
-<li>Select <strong>SQL</strong> from the sidebar <img src="/2018/11/18/xampp-connect-to-GCP-mysql/sql.png"></li>
-<li>Create a MySQL instance, please do <strong>keep your password</strong> <img src="/2018/11/18/xampp-connect-to-GCP-mysql/create.png"></li>
+<li>Select <strong>SQL</strong> from the sidebar <img src="/2018/11/18/xampp-connect-to-GCP-mysql/sql.png" loading="lazy" decoding="async"></li>
+<li>Create a MySQL instance, please do <strong>keep your password</strong> <img src="/2018/11/18/xampp-connect-to-GCP-mysql/create.png" loading="lazy" decoding="async"></li>
 <li>Wait a few minutes for Google setup the MySQL instance</li>
 <li>Click your instance name</li>
-<li>Go to <strong>overview</strong> tab and copy MySQL IP address, <code>e.g. 1.2.3.4</code> <img src="/2018/11/18/xampp-connect-to-GCP-mysql/mysql-ip.png"></li>
-<li>Open XAMPP phpMyAdmin Config, located in <code>XAMPP &gt; Apache &gt; Config &gt; phpMyAdmin(config.inc.php)</code> <img src="/2018/11/18/xampp-connect-to-GCP-mysql/xampp.png"></li>
+<li>Go to <strong>overview</strong> tab and copy MySQL IP address, <code>e.g. 1.2.3.4</code> <img src="/2018/11/18/xampp-connect-to-GCP-mysql/mysql-ip.png" loading="lazy" decoding="async"></li>
+<li>Open XAMPP phpMyAdmin Config, located in <code>XAMPP &gt; Apache &gt; Config &gt; phpMyAdmin(config.inc.php)</code> <img src="/2018/11/18/xampp-connect-to-GCP-mysql/xampp.png" loading="lazy" decoding="async"></li>
 <li><p>Edit following lines in the configuration</p>
 <pre><code class="php"><span class="comment">/* Paste username / password */</span>
 $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'user'</span>] = <span class="string">'root'</span>;
@@ -480,9 +465,9 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
 </code></pre>
 </li>
 <li>Go to <strong>Authorization(連線設定)</strong> tab</li>
-<li>Click <code>Add network</code> under public ip <img src="/2018/11/18/xampp-connect-to-GCP-mysql/add-network.png"></li>
+<li>Click <code>Add network</code> under public ip <img src="/2018/11/18/xampp-connect-to-GCP-mysql/add-network.png" loading="lazy" decoding="async"></li>
 <li>Paste your ip address, which could be found through <a href="http://ipv4.whatismyv6.com/" target="_blank" rel="noopener">What is my ip</a>    </li>
-<li>Start XAMPP Apache, go to <a href="http://localhost/phpmyadmin/" target="_blank" rel="noopener">http://localhost/phpmyadmin/</a> and find it is connected, enjoy :) <img src="/2018/11/18/xampp-connect-to-GCP-mysql/phpadmin.png">
+<li>Start XAMPP Apache, go to <a href="http://localhost/phpmyadmin/" target="_blank" rel="noopener">http://localhost/phpmyadmin/</a> and find it is connected, enjoy :) <img src="/2018/11/18/xampp-connect-to-GCP-mysql/phpadmin.png" loading="lazy" decoding="async">
 </li>
 </ol>
 <h2 id="Reference"><a href="#Reference" class="headerlink" title="Reference"></a>Reference</h2><ul>
@@ -1261,7 +1246,7 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
 
     <footer id="footer" class="footer">
       <div class="footer-inner">
-        <div class="copyright">&copy; <span itemprop="copyrightYear">2026</span>
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2027</span>
   <span class="with-love" id="animate">
     <i class="fa fa-user"></i>
   </span>
@@ -1316,17 +1301,6 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
 
   
 
-<script type="text/javascript">
-  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
-    window.Promise = null;
-  }
-</script>
-
-
-
-
-
-  
 
 
 
@@ -1335,7 +1309,7 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
 
 
 
-  
+
 
 
 
@@ -1353,36 +1327,15 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
 
   
   
-    <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+    <script defer type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
   
 
 
   
 
 
-  <script type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/motion.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
 
 
@@ -1390,22 +1343,22 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
   
 
 
-  <script type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
-
-
-
-  
-  <script type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
-<script type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
 
 
 
   
+  <script defer type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
+<script defer type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
 
 
-  <script type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
+
+  
+
+
+  <script defer type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
 
 
 
@@ -1474,6 +1427,7 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
   
 
   <script type="text/javascript">
+    window.addEventListener('DOMContentLoaded', function() {
     // Popup Window;
     var isfetched = false;
     var isXml = true;
@@ -1835,6 +1789,7 @@ $cfg[<span class="string">'Servers'</span>][$i][<span class="string">'host'</spa
         }
       }
     })();
+    });
   </script>
 
 

@@ -11,10 +11,8 @@
 
 
 
-  
 
-
-<html class="theme-next gemini use-motion" lang="en">
+<html class="theme-next gemini" lang="en">
 <head><meta name="generator" content="Hexo 3.9.0">
   <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -52,10 +50,6 @@
 
 
 
-  
-  
-  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css">
-
 
 
 
@@ -87,11 +81,11 @@
     scheme: 'Gemini',
     version: '6.3.0',
     sidebar: {"position":"left","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
-    fancybox: true,
-    fastclick: true,
+    fancybox: false,
+    fastclick: false,
     lazyload: false,
     tabs: true,
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    motion: {"enable":false,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
     algolia: {
       applicationID: '',
       apiKey: '',
@@ -123,7 +117,7 @@
 <meta property="og:locale" content="en">
 <meta property="og:image" content="https://www.paddingleft.com/2017/04/15/javascript-sourcemap-debugging/developer_tools_sorcemap.jpg">
 <meta property="og:image" content="https://www.paddingleft.com/2017/04/15/javascript-sourcemap-debugging/react_typescript_debug_successful.jpg">
-<meta property="og:updated_time" content="2026-12-31T10:03:31.743Z">
+<meta property="og:updated_time" content="2027-01-01T15:25:12.190Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Enable chrome source maps setting for debugging source script">
 <meta name="twitter:description" content="Open Developer tools (F12) =&amp;gt; Settings (F1) =&amp;gt; Enable JavaScript source maps">
@@ -167,15 +161,6 @@
 
 
 
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-93986058-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-93986058-1');
-</script>
 
 
 
@@ -408,7 +393,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -452,8 +437,8 @@
       
 
       
-        <p>Open Developer tools (F12) =&gt; Settings (F1) =&gt; Enable JavaScript source maps<br><img src="/2017/04/15/javascript-sourcemap-debugging/developer_tools_sorcemap.jpg"><br><a id="more"></a></p>
-<p>成功在chrome中debug .tsx檔(react+typescript)<br><img src="/2017/04/15/javascript-sourcemap-debugging/react_typescript_debug_successful.jpg"></p>
+        <p>Open Developer tools (F12) =&gt; Settings (F1) =&gt; Enable JavaScript source maps<br><img src="/2017/04/15/javascript-sourcemap-debugging/developer_tools_sorcemap.jpg" loading="lazy" decoding="async"><br><a id="more"></a></p>
+<p>成功在chrome中debug .tsx檔(react+typescript)<br><img src="/2017/04/15/javascript-sourcemap-debugging/react_typescript_debug_successful.jpg" loading="lazy" decoding="async"></p>
 
       
     </div>
@@ -1198,7 +1183,7 @@
 
     <footer id="footer" class="footer">
       <div class="footer-inner">
-        <div class="copyright">&copy; <span itemprop="copyrightYear">2026</span>
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2027</span>
   <span class="with-love" id="animate">
     <i class="fa fa-user"></i>
   </span>
@@ -1253,17 +1238,6 @@
 
   
 
-<script type="text/javascript">
-  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
-    window.Promise = null;
-  }
-</script>
-
-
-
-
-
-  
 
 
 
@@ -1272,7 +1246,7 @@
 
 
 
-  
+
 
 
 
@@ -1290,36 +1264,15 @@
 
   
   
-    <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+    <script defer type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
   
 
 
   
 
 
-  <script type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/motion.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
 
 
@@ -1327,22 +1280,22 @@
   
 
 
-  <script type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
-
-
-
-  
-  <script type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
-<script type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
 
 
 
   
+  <script defer type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
+<script defer type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
 
 
-  <script type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
+
+  
+
+
+  <script defer type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
 
 
 
@@ -1411,6 +1364,7 @@
   
 
   <script type="text/javascript">
+    window.addEventListener('DOMContentLoaded', function() {
     // Popup Window;
     var isfetched = false;
     var isXml = true;
@@ -1772,6 +1726,7 @@
         }
       }
     })();
+    });
   </script>
 
 

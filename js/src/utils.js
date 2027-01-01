@@ -110,7 +110,11 @@ NexT.utils = NexT.$u = {
     });
 
     $top.on('click', function () {
-      $('body').velocity('scroll');
+      if ($.isFunction($('body').velocity)) {
+        $('body').velocity('scroll');
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     });
   },
 

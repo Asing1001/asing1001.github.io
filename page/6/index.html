@@ -11,10 +11,8 @@
 
 
 
-  
 
-
-<html class="theme-next gemini use-motion" lang="en">
+<html class="theme-next gemini" lang="en">
 <head><meta name="generator" content="Hexo 3.9.0">
   <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -52,10 +50,6 @@
 
 
 
-  
-  
-  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css">
-
 
 
 
@@ -87,11 +81,11 @@
     scheme: 'Gemini',
     version: '6.3.0',
     sidebar: {"position":"left","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
-    fancybox: true,
-    fastclick: true,
+    fancybox: false,
+    fastclick: false,
     lazyload: false,
     tabs: true,
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    motion: {"enable":false,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
     algolia: {
       applicationID: '',
       apiKey: '',
@@ -161,15 +155,6 @@
 
 
 
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-93986058-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-93986058-1');
-</script>
 
 
 
@@ -407,7 +392,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -453,15 +438,15 @@
       
         
           
-            <p>It is painful to install something on server without internet access, you need to download package manually and upload it. <a href="http://www.youngzsoft.net/ccproxy/" target="_blank" rel="noopener">CCProxy</a> could help your server use your computer internet temporarily, here is the steps :</p>
-<ol>
-<li><a href="http://www.youngzsoft.net/ccproxy/proxy-server-download.htm" target="_blank" rel="noopener">Download</a> CCProxy</li>
-<li>Go through CCProxy setup wizard</li>
-<li>Open <code>CCProxy &gt; Options</code> to check your port and your ip address.<img src="/2018/03/30/grant-internet-access-by-ccproxy/ccproxy.jpg"></li>
-<li>Login to your linux server, use your CCProxy as proxy server, then you can <code>curl</code> to check if it works. <figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">[root@linux ~]# export http_proxy=http://172.16.49.170:808/</span><br><span class="line">[root@linux ~]# export https_proxy=http://172.16.49.170:808/</span><br><span class="line">[root@linux ~]# curl http://www.google.com</span><br><span class="line"><span class="meta">&lt;!DOCTYPE <span class="meta-keyword">html</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">html</span> <span class="attr">lang</span>=<span class="string">en</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">meta</span> <span class="attr">charset</span>=<span class="string">utf-8</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">meta</span> <span class="attr">name</span>=<span class="string">viewport</span> <span class="attr">content</span>=<span class="string">"initial-scale=1, minimum-scale=1, width=device-width"</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">title</span>&gt;</span>Error 404 (Not Found)!!1<span class="tag">&lt;/<span class="name">title</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">style</span>&gt;</span></span><br><span class="line"><span class="css">    *&#123;<span class="attribute">margin</span>:<span class="number">0</span>;<span class="attribute">padding</span>:<span class="number">0</span>&#125;<span class="selector-tag">html</span>,<span class="selector-tag">code</span>&#123;<span class="attribute">font</span>:<span class="number">15px</span>/<span class="number">22px</span> arial,sans-serif&#125;<span class="selector-tag">html</span>&#123;<span class="attribute">background</span>:<span class="number">#fff</span>;<span class="attribute">color</span>:<span class="number">#222</span>;<span class="attribute">padding</span>:<span class="number">15px</span>&#125;<span class="selector-tag">body</span>&#123;<span class="attribute">margin</span>:<span class="number">7%</span> auto <span class="number">0</span>;<span class="attribute">max-width</span>:<span class="number">390px</span>;<span class="attribute">min-height</span>:<span class="number">180px</span>;<span class="attribute">padding</span>:<span class="number">30px</span> <span class="number">0</span> <span class="number">15px</span>&#125;* &gt; <span class="selector-tag">body</span>&#123;<span class="attribute">background</span>:<span class="built_in">url</span>(//www.google.com/images/errors/robot.png) <span class="number">100%</span> <span class="number">5px</span> no-repeat;<span class="attribute">padding-right</span>:<span class="number">205px</span>&#125;<span class="selector-tag">p</span>&#123;<span class="attribute">margin</span>:<span class="number">11px</span> <span class="number">0</span> <span class="number">22px</span>;<span class="attribute">overflow</span>:hidden&#125;<span class="selector-tag">ins</span>&#123;<span class="attribute">color</span>:<span class="number">#777</span>;<span class="attribute">text-decoration</span>:none&#125;<span class="selector-tag">a</span> <span class="selector-tag">img</span>&#123;<span class="attribute">border</span>:<span class="number">0</span>&#125;<span class="keyword">@media</span> screen <span class="keyword">and</span> (<span class="attribute">max-width:</span><span class="number">772px</span>)&#123;<span class="selector-tag">body</span>&#123;<span class="attribute">background</span>:none;<span class="attribute">margin-top</span>:<span class="number">0</span>;<span class="attribute">max-width</span>:none;<span class="attribute">padding-right</span>:<span class="number">0</span>&#125;&#125;<span class="selector-id">#logo</span>&#123;<span class="attribute">background</span>:<span class="built_in">url</span>(//www.google.com/images/branding/googlelogo/<span class="number">1</span>x/googlelogo_color_150x54dp.png) no-repeat;<span class="attribute">margin-left</span>:-<span class="number">5px</span>&#125;<span class="keyword">@media</span> <span class="keyword">only</span> screen <span class="keyword">and</span> (<span class="attribute">min-resolution:</span><span class="number">192dpi</span>)&#123;<span class="selector-id">#logo</span>&#123;<span class="attribute">background</span>:<span class="built_in">url</span>(//www.google.com/images/branding/googlelogo/<span class="number">2</span>x/googlelogo_color_150x54dp.png) no-repeat <span class="number">0%</span> <span class="number">0%</span>/<span class="number">100%</span> <span class="number">100%</span>;<span class="attribute">-moz-border-image</span>:<span class="built_in">url</span>(//www.google.com/images/branding/googlelogo/<span class="number">2</span>x/googlelogo_color_150x54dp.png) <span class="number">0</span>&#125;&#125;<span class="keyword">@media</span> <span class="keyword">only</span> screen <span class="keyword">and</span> (<span class="attribute">-webkit-min-device-pixel-ratio:</span><span class="number">2</span>)&#123;<span class="selector-id">#logo</span>&#123;<span class="attribute">background</span>:<span class="built_in">url</span>(//www.google.com/images/branding/googlelogo/<span class="number">2</span>x/googlelogo_color_150x54dp.png) no-repeat;<span class="attribute">-webkit-background-size</span>:<span class="number">100%</span> <span class="number">100%</span>&#125;&#125;<span class="selector-id">#logo</span>&#123;<span class="attribute">display</span>:inline-block;<span class="attribute">height</span>:<span class="number">54px</span>;<span class="attribute">width</span>:<span class="number">150px</span>&#125;</span></span><br><span class="line"><span class="tag">&lt;/<span class="name">style</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">//www.google.com/</span>&gt;</span><span class="tag">&lt;<span class="name">span</span> <span class="attr">id</span>=<span class="string">logo</span> <span class="attr">aria-label</span>=<span class="string">Google</span>&gt;</span><span class="tag">&lt;/<span class="name">span</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">p</span>&gt;</span><span class="tag">&lt;<span class="name">b</span>&gt;</span>404.<span class="tag">&lt;/<span class="name">b</span>&gt;</span> <span class="tag">&lt;<span class="name">ins</span>&gt;</span>That’s an error.<span class="tag">&lt;/<span class="name">ins</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;<span class="name">p</span>&gt;</span>The requested URL <span class="tag">&lt;<span class="name">code</span>&gt;</span>/1.1<span class="tag">&lt;/<span class="name">code</span>&gt;</span> was not found on this server.  <span class="tag">&lt;<span class="name">ins</span>&gt;</span>That’s all we know.<span class="tag">&lt;/<span class="name">ins</span>&gt;</span></span><br></pre></td></tr></table></figure></li>
-</ol>
-
-          
+          It is painful to install something on server without internet access, you need to download package manually and upload it. CCProxy could help your server use your computer internet temporarily, here i
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/03/30/grant-internet-access-by-ccproxy/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -576,7 +561,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -622,18 +607,21 @@
       
         
           
-            <h2 id="TL-DR"><a href="#TL-DR" class="headerlink" title="TL;DR"></a>TL;DR</h2><ol>
-<li><code>yarn why contextify</code></li>
-<li>Remove/Update the result dependency from step 1. by modify <code>package.json</code>.</li>
-<li><code>npm install</code></li>
-</ol>
-<h2 id="Full-scenario"><a href="#Full-scenario" class="headerlink" title="Full scenario"></a>Full scenario</h2><p>Today I encounter an error when <code>npm install</code>, the error look like this : </p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">error M:\Github\asing1001.github.io\node_modules\contextify: Command failed.</span><br><span class="line">...</span><br><span class="line">...</span><br><span class="line">..\src\contextify.cc(150): error C2039: &apos;SetAccessCheckCallbacks&apos;: is not a member of &apos;v8::ObjectTemplate&apos;</span><br></pre></td></tr></table></figure>
-<p>This is caused by the package <code>contextify</code> too old, to find out which package dependent on <code>contextify</code>, I use <code>yarn why contextify</code> in command prompt :</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">M:\Github\asing1001.github.io&gt; yarn why contextify</span><br><span class="line">yarn why v0.22.0</span><br><span class="line">[1/4] Why <span class="keyword">do</span> we have the module <span class="string">"contextify"</span>...?</span><br><span class="line">[2/4] Initialising dependency graph...</span><br><span class="line">[3/4] Finding dependency...</span><br><span class="line">[4/4] Calculating file sizes...</span><br><span class="line">info This module exists because <span class="string">"hexo-migrator-blogger#to-markdown#jsdom"</span> depends on it.</span><br><span class="line">Done <span class="keyword">in</span> 2.30s.</span><br></pre></td></tr></table></figure>
-<p>Obviously it is refenrence by dependency <code>hexo-migrator-blogger</code>, I update <code>package.json</code> to remove this package and <code>npm install</code> again, it is fixed :)</p>
+          TL;DR
+yarn why contextify
+Remove/Update the result dependency from step 1. by modify package.json.
+npm install
 
-          
+Full scenarioToday I encounter an error when npm install, the error look like this : 
+12
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/03/29/node-gyp-rebuild-contextify-error/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -748,7 +736,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -794,36 +782,17 @@
       
         
           
-            <h2 id="Before-start"><a href="#Before-start" class="headerlink" title="Before start"></a>Before start</h2><p>To enable Gitlab-CI, you need to install runners, it is an external service to help build your project. Make sure network between Gitlab server and runner is accessible.</p>
-<h2 id="Install"><a href="#Install" class="headerlink" title="Install"></a>Install</h2><ol>
-<li><a href="https://docs.gitlab.com/runner/install/" target="_blank" rel="noopener">Download gitlab-runner.exe</a> to a folder, ex:<code>C:\GitLab-Runner</code></li>
-<li><p>Run Command prompt(Administrator):</p>
- <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">gitlab-runner.exe register</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>Enter URL and token from <code>Project &gt; settings &gt; CI/CD &gt; Runners settings</code>, choose <a href="https://docs.gitlab.com/runner/executors/" target="_blank" rel="noopener">executor</a> as <code>shell</code>.</p>
-</li>
-<li><p>After register succeed, run</p>
- <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">gitlab-runner install</span><br><span class="line">gitlab-runner start</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>Go to <code>Project &gt; settings &gt; CI/CD &gt; Runners settings</code> again, you should find your runner here</p>
-<img src="/2018/03/26/gitlab-ci-runner-install/gitlab_runner.jpg"></li>
-<li>Start using the runner by creating first <code>.gitlab-ci.yml</code> in your project root folder</li>
-</ol>
-<h2 id="Update"><a href="#Update" class="headerlink" title="Update"></a>Update</h2><ol>
-<li><p>Stop service:</p>
- <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> C:\GitLab-Runner</span><br><span class="line">gitlab-runner stop</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>Download the <a href="https://docs.gitlab.com/runner/install/" target="_blank" rel="noopener">newest binary</a> and replace current <code>gitlab-runner.exe</code>.</p>
-</li>
-<li><p>Start service:</p>
- <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">gitlab-runner start</span><br></pre></td></tr></table></figure>
-</li>
-</ol>
-<h2 id="Uninstall"><a href="#Uninstall" class="headerlink" title="Uninstall"></a>Uninstall</h2><p>Command prompt (Administrator):</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> C:\GitLab-Runner</span><br><span class="line">gitlab-runner stop</span><br><span class="line">gitlab-runner uninstall</span><br><span class="line"><span class="built_in">cd</span> ..</span><br><span class="line">rmdir /s GitLab-Runner</span><br></pre></td></tr></table></figure>
-<h2 id="Reference"><a href="#Reference" class="headerlink" title="Reference"></a>Reference</h2><p><a href="https://docs.gitlab.com/runner/" target="_blank" rel="noopener">https://docs.gitlab.com/runner/</a></p>
-
-          
+          Before startTo enable Gitlab-CI, you need to install runners, it is an external service to help build your project. Make sure network between Gitlab server and runner is accessible.
+Install
+Download g
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/03/26/gitlab-ci-runner-install/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -938,7 +907,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -984,13 +953,15 @@
       
         
           
-            <p>To create same environment in python, you must know <code>requirements.txt</code>, it includes packages dependencies and let you install by a single command, a requirements.txt looks like this :<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">beautifulsoup4==4.6.0</span><br><span class="line">certifi==2018.1.18</span><br><span class="line">chardet==3.0.4</span><br></pre></td></tr></table></figure></p>
-<h3 id="To-generate-requirements-txt"><a href="#To-generate-requirements-txt" class="headerlink" title="To generate requirements.txt"></a>To generate requirements.txt</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"># Without using virtual environment</span><br><span class="line">pip install pipreqs</span><br><span class="line">pipreqs /path/to/project</span><br><span class="line"></span><br><span class="line"># With virtual environment</span><br><span class="line">pip freeze &gt; requirements.txt</span><br></pre></td></tr></table></figure>
-<h3 id="Install-packages-from-requirements-txt"><a href="#Install-packages-from-requirements-txt" class="headerlink" title="Install packages from requirements.txt :"></a>Install packages from requirements.txt :</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip install -r requirements.txt</span><br></pre></td></tr></table></figure>
-<h3 id="pip-install-bypass-SSL-certificate"><a href="#pip-install-bypass-SSL-certificate" class="headerlink" title="pip install bypass SSL certificate :"></a>pip install bypass SSL certificate :</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">pip install --trusted-host pypi.python.org &lt;package_name&gt;</span><br><span class="line"></span><br><span class="line"><span class="comment"># Combine with requirements.txt</span></span><br><span class="line">pip install --trusted-host pypi.python.org -r requirements.txt</span><br></pre></td></tr></table></figure>
-<h3 id="Reference"><a href="#Reference" class="headerlink" title="Reference"></a>Reference</h3><p><a href="https://github.com/bndr/pipreqs" target="_blank" rel="noopener">https://github.com/bndr/pipreqs</a><br><code>pip install --help</code> is your friend.</p>
-
-          
+          To create same environment in python, you must know requirements.txt, it includes packages dependencies and let you install by a single command, a requirements.txt looks like this :123beautifulsoup4==
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/03/18/python-pip-install/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -1105,7 +1076,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -1151,15 +1122,16 @@
       
         
           
-            <h3 id="Directly-copy-db-from-ip"><a href="#Directly-copy-db-from-ip" class="headerlink" title="Directly copy db from ip :"></a>Directly copy db from ip :</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">mongo &lt;ip&gt;</span><br><span class="line">use admin</span><br><span class="line">db.runCommand(&#123;copydb:1, fromdb:<span class="string">"&lt;DB Name&gt;"</span>, todb:<span class="string">"&lt;DB Name&gt;"</span>, fromhost:<span class="string">"&lt;DB HOST IP&gt;"</span>&#125;)</span><br></pre></td></tr></table></figure>
-<h3 id="Export-Restore-DB"><a href="#Export-Restore-DB" class="headerlink" title="Export / Restore DB"></a>Export / Restore DB</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Export</span></span><br><span class="line">mongodump --db &lt;dbname&gt;</span><br><span class="line"></span><br><span class="line"><span class="comment"># Restore</span></span><br><span class="line">mongorestore --port &lt;port number&gt; &lt;path to backup folder&gt;</span><br><span class="line"><span class="comment"># e.g. mongorestore --port 27017 X:\dump</span></span><br></pre></td></tr></table></figure>
-<h3 id="Note"><a href="#Note" class="headerlink" title="Note :"></a>Note :</h3><ol>
-<li>Run commands in administrator mode</li>
-<li>If commands not found, excute commands under mongodb <code>bin</code> folder, windows default path : <code>C:\Program Files\MongoDB\Server\3.2\bin\</code></li>
-</ol>
-<h3 id="Reference"><a href="#Reference" class="headerlink" title="Reference :"></a>Reference :</h3><p><a href="https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools/" target="_blank" rel="noopener">https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools/</a></p>
-
-          
+          Directly copy db from ip :123mongo &lt;ip&gt;use admindb.runCommand(&#123;copydb:1, fromdb:"&lt;DB Name&gt;", todb:"&lt;DB Name&gt;", fromhost:"&lt;DB HOST IP&gt;"&#125;)
+Export / Restore DB123456# Ex
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/03/10/copy-backup-mongodb/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -1274,7 +1246,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -1320,13 +1292,20 @@
       
         
           
-            <p>To convert Markdown into Word format, <a href="https://github.com/jgm/pandoc/wiki" target="_blank" rel="noopener">pandoc</a> is the best tool I found.</p>
-<ul>
-<li>Step1 : <a href="https://github.com/jgm/pandoc/releases" target="_blank" rel="noopener">Install pandoc</a></li>
-<li>Step2 : <code>pandoc myfile.md -o myfile.docx</code></li>
-</ul>
+          To convert Markdown into Word format, pandoc is the best tool I found.
+
+Step1 : Install pandoc
+Step2 : pandoc myfile.md -o myfile.docx
+
 
           
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/02/13/markdown-to-word-pandoc/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -1441,7 +1420,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -1487,20 +1466,21 @@
       
         
           
-            <ul>
-<li><code>ctrl + alt + /</code> : Show Keyboard Shortcut</li>
-<li><code>ctrl + 口||</code> : Screenshot</li>
-<li><code>ctrl + shift + 口||</code> : Screenshot region</li>
-<li><code>ctrl + shift + i</code> : Open developer tools</li>
-<li><code>alt + search</code> : Toggle Caps Lock</li>
-<li><code>alt + shift + m</code> : Open file manager</li>
-<li><code>ctrl + space</code> : Change input method</li>
-<li><code>shift + esc</code> : Open task manager</li>
-<li><code>ctrl + alt + t</code> : Open terminal</li>
-<li><code>search + button between esc and power</code> : F1~F10</li>
-</ul>
-
           
+ctrl + alt + / : Show Keyboard Shortcut
+ctrl + 口|| : Screenshot
+ctrl + shift + 口|| : Screenshot region
+ctrl + shift + i : Open developer tools
+alt + search : Toggle Caps Lock
+alt + shift + m : Open f
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/02/10/chromebook-shortcut/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -1615,7 +1595,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -1661,20 +1641,17 @@
       
         
           
-            <p>Recently I found that AWS <code>Cloud9</code> is so good that help me coding in my chromebook.<br>Here I want to share how I use it with my nodejs project, it is free, fast and easy.</p>
-<ol>
-<li>Go to <a href="https://aws.amazon.com/tw/cloud9/" target="_blank" rel="noopener">https://aws.amazon.com/tw/cloud9/</a></li>
-<li>Click <code>Create environment</code> and choose your preference</li>
-<li>Wait seconds to see your cloud9 IDE</li>
-<li>To switch keyboard setting, go to <code>Edit</code> &gt; <code>Keyboard mode</code> &gt; <code>Sublime</code> <code>Vim</code> <code>Emac</code>  </li>
-<li><p>Setup nodejs developement environment via terminal</p>
- <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Clone repo </span></span><br><span class="line">git <span class="built_in">clone</span> repo</span><br><span class="line"></span><br><span class="line"><span class="comment"># Switch node version</span></span><br><span class="line">nvm install --lts</span><br><span class="line"></span><br><span class="line"><span class="comment"># Use new version</span></span><br><span class="line">nvm use stable</span><br><span class="line"></span><br><span class="line"><span class="comment"># Install yarn</span></span><br><span class="line">sudo npm install -g yarn</span><br><span class="line"></span><br><span class="line"><span class="comment"># Install package</span></span><br><span class="line">yarn</span><br><span class="line"></span><br><span class="line"><span class="comment"># Start application</span></span><br><span class="line">npm start</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>To browse application webpage, go to <code>Preview</code> &gt; <code>Preview Running Application</code></p>
-</li>
-</ol>
+          Recently I found that AWS Cloud9 is so good that help me coding in my chromebook.Here I want to share how I use it with my nodejs project, it is free, fast and easy.
 
-          
+Go to https://aws.amazon.com/tw/c
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/02/09/aws-ide-cloud9/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -1789,7 +1766,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -1835,10 +1812,16 @@
       
         
           
-            <p><strong>Always use <code>man commandName</code> to know what the command is before copy and paste.</strong></p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Open a new shell with root, exit with "exit" or "ctrl+d"</span></span><br><span class="line">sudo su -</span><br><span class="line"></span><br><span class="line"><span class="comment"># Show how to use a command</span></span><br><span class="line">man <span class="built_in">command</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># Find first excutable path</span></span><br><span class="line">whichis <span class="built_in">command</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># Find every excutable path</span></span><br><span class="line">whereis <span class="built_in">command</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># Use proxy</span></span><br><span class="line"><span class="built_in">export</span> http_proxy=http://server-ip:port/</span><br><span class="line"><span class="built_in">export</span> https_proxy=http://server-ip:port/</span><br><span class="line"></span><br><span class="line"><span class="comment"># Check CentOS version</span></span><br><span class="line">rpm --query centos-release</span><br><span class="line"></span><br><span class="line"><span class="comment"># Read file</span></span><br><span class="line">cat filename</span><br><span class="line"></span><br><span class="line"><span class="comment"># Write file (after excute, type content and ctrl+d to save)</span></span><br><span class="line">cat &gt; filename</span><br><span class="line"></span><br><span class="line"><span class="comment"># RPM install</span></span><br><span class="line">rpm -ivh file.rpm</span><br><span class="line"></span><br><span class="line"><span class="comment"># switch to last directory</span></span><br><span class="line"><span class="built_in">cd</span> -</span><br><span class="line"></span><br><span class="line"><span class="comment"># Download file with wget -c=continue download</span></span><br><span class="line">wget -c --header <span class="string">"Cookie: foo=bar"</span> http://url/to/file`</span><br><span class="line"></span><br><span class="line"><span class="comment"># Force reboot immediately</span></span><br><span class="line">reboot -f</span><br><span class="line"></span><br><span class="line"><span class="comment"># Rename files</span></span><br><span class="line">rename &lt;old name&gt; &lt;new name&gt; &lt;Regex match&gt;</span><br><span class="line"></span><br><span class="line"><span class="comment"># Connect to openvpn</span></span><br><span class="line">sudo openvpn --config client.ovpn</span><br><span class="line"></span><br><span class="line"><span class="comment"># List port listening</span></span><br><span class="line">lsof -i :&lt;port&gt;</span><br><span class="line"></span><br><span class="line"><span class="comment"># kill process by id</span></span><br><span class="line"><span class="built_in">kill</span> PID</span><br><span class="line"></span><br><span class="line"><span class="comment"># List recent command history</span></span><br><span class="line"><span class="built_in">history</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># excute command from history</span></span><br><span class="line">!&lt;search text&gt;</span><br><span class="line">!vi <span class="comment"># excute recent command contains vi</span></span><br></pre></td></tr></table></figure>
-
-          
+          Always use man commandName to know what the command is before copy and paste.
+12345678910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455# Open a new shell wi
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2018/02/08/linux-cmd/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -1953,7 +1936,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -1999,12 +1982,15 @@
       
         
           
-            <p>Recently my co-worker recommends a great VS extension <a href="https://marketplace.visualstudio.com/items?itemName=MadsKristensen.NPMTaskRunner" target="_blank" rel="noopener">NPM task runner</a>. Instead of running NPM task via a separate terminal, it will discover NPM task via package.json and run them inside Visual Studio by a double-click.</p>
-<p>Install via <code>Tools &gt; Extensions and Updates &gt; Online &gt; Search NPM task runner</code><br><img src="/2017/10/30/vs-npm-task-runner/extension.jpg"></p>
-<p>Task Runner Explorer locate in <code>View &gt; Other Windows &gt; Task Runner Explorer</code><br>Run task by double-click tasks in sidebar, close it by <code>x</code> button<br><img src="/2017/10/30/vs-npm-task-runner/task-runner.jpg"></p>
-<p>If your task fails, it probably references to wrong NPM or Node.js, to fix it change the order in <code>Tools &gt; Options &gt; Projects and Solutions &gt; External Web Tools</code>. I lift-up <code>${PATH}</code> to the second one.<br><img src="/2017/10/30/vs-npm-task-runner/setting.jpg"></p>
-
-          
+          Recently my co-worker recommends a great VS extension NPM task runner. Instead of running NPM task via a separate terminal, it will discover NPM task via package.json and run them inside Visual Studio
+          ...
+          <!--noindex-->
+          <div class="post-button text-center">
+            <a class="btn" href="/2017/10/30/vs-npm-task-runner/" rel="contents">
+              Read more &raquo;
+            </a>
+          </div>
+          <!--/noindex-->
         
       
     </div>
@@ -2686,7 +2672,7 @@
 
     <footer id="footer" class="footer">
       <div class="footer-inner">
-        <div class="copyright">&copy; <span itemprop="copyrightYear">2026</span>
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2027</span>
   <span class="with-love" id="animate">
     <i class="fa fa-user"></i>
   </span>
@@ -2741,17 +2727,6 @@
 
   
 
-<script type="text/javascript">
-  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
-    window.Promise = null;
-  }
-</script>
-
-
-
-
-
-  
 
 
 
@@ -2760,7 +2735,7 @@
 
 
 
-  
+
 
 
 
@@ -2778,36 +2753,15 @@
 
   
   
-    <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+    <script defer type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
   
 
 
   
 
 
-  <script type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/motion.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
 
 
@@ -2815,9 +2769,9 @@
   
 
 
-  <script type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
 
 
 
@@ -2826,7 +2780,7 @@
   
 
 
-  <script type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
 
 
 
@@ -2864,6 +2818,7 @@
   
 
   <script type="text/javascript">
+    window.addEventListener('DOMContentLoaded', function() {
     // Popup Window;
     var isfetched = false;
     var isXml = true;
@@ -3225,6 +3180,7 @@
         }
       }
     })();
+    });
   </script>
 
 

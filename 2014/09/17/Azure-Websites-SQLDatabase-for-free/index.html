@@ -11,10 +11,8 @@
 
 
 
-  
 
-
-<html class="theme-next gemini use-motion" lang="en">
+<html class="theme-next gemini" lang="en">
 <head><meta name="generator" content="Hexo 3.9.0">
   <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -52,10 +50,6 @@
 
 
 
-  
-  
-  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css">
-
 
 
 
@@ -87,11 +81,11 @@
     scheme: 'Gemini',
     version: '6.3.0',
     sidebar: {"position":"left","display":"post","offset":12,"b2t":false,"scrollpercent":false,"onmobile":false},
-    fancybox: true,
-    fastclick: true,
+    fancybox: false,
+    fastclick: false,
     lazyload: false,
     tabs: true,
-    motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
+    motion: {"enable":false,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},
     algolia: {
       applicationID: '',
       apiKey: '',
@@ -130,7 +124,7 @@
 <meta property="og:image" content="https://3.bp.blogspot.com/-8IdBGmmLFck/VBiIy9wsA-I/AAAAAAAAJN8/zsJHWX112LI/s1600/2014-09-17%2B02_55_48-Greenshot.jpg">
 <meta property="og:image" content="https://2.bp.blogspot.com/-eZbZi08Ibv8/VBiIz6WwzxI/AAAAAAAAJOM/H-cYk1uFFlE/s1600/2014-09-17%2B02_57_08-Greenshot.jpg">
 <meta property="og:image" content="https://4.bp.blogspot.com/-PRmNlwla-UA/VBiLkiYWj8I/AAAAAAAAJOY/ROfIeHFUTww/s1600/2014-09-17%2B03_10_20-Greenshot.jpg">
-<meta property="og:updated_time" content="2026-12-31T10:03:31.706Z">
+<meta property="og:updated_time" content="2027-01-01T15:25:12.173Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="利用 SQL Compact Edition 免費建立擁有 DataBase 的 Azure Websites">
 <meta name="twitter:description" content="在只有免費服務才使用的這個時代，如果只是一個小型網站自然不想月花150使用Azure SQL Server，但自己也沒有Server怎麼辦呢？">
@@ -174,15 +168,6 @@
 
 
 
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-93986058-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-93986058-1');
-</script>
 
 
 
@@ -415,7 +400,7 @@
                 
                   <span class="post-meta-item-text">Edited on</span>
                 
-                <time title="Modified: 2026-12-31 10:03:31" itemprop="dateModified" datetime="2026-12-31T10:03:31+00:00">2026-12-31</time>
+                <time title="Modified: 2027-01-01 15:25:12" itemprop="dateModified" datetime="2027-01-01T15:25:12+00:00">2027-01-01</time>
               
             
           </span>
@@ -465,25 +450,25 @@
 <ol>
 <li>EntityFrame.SqlServerCompact   </li>
 <li><p>Microsoft SQL Server Compact Edition  </p>
-<p><a href="https://2.bp.blogspot.com/-cr8g6oMLi48/VBiC7cc6auI/AAAAAAAAJNU/3Tpl8VdYwzk/s1600/2014-09-17%2B02_15_56-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://2.bp.blogspot.com/-cr8g6oMLi48/VBiC7cc6auI/AAAAAAAAJNU/3Tpl8VdYwzk/s1600/2014-09-17%2B02_15_56-Greenshot.jpg" alt></a></p>
+<p><a href="https://2.bp.blogspot.com/-cr8g6oMLi48/VBiC7cc6auI/AAAAAAAAJNU/3Tpl8VdYwzk/s1600/2014-09-17%2B02_15_56-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://2.bp.blogspot.com/-cr8g6oMLi48/VBiC7cc6auI/AAAAAAAAJNU/3Tpl8VdYwzk/s1600/2014-09-17%2B02_15_56-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 </li>
 </ol>
 <h2 id="第二步：加入以下連線字串至Web-Config區段中"><a href="#第二步：加入以下連線字串至Web-Config區段中" class="headerlink" title="第二步：加入以下連線字串至Web.Config區段中"></a>第二步：加入以下連線字串至Web.Config<connectionstrings></connectionstrings>區段中</h2><figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">add</span> <span class="attr">name</span> =<span class="string">"DefaultConnection"</span> <span class="attr">connectionString</span> =<span class="string">"Data Source=|DataDirectory|CompactDB.sdf"</span> <span class="attr">providerName</span> =<span class="string">"System.Data.SqlServerCe.4.0"</span> /&gt;</span></span><br></pre></td></tr></table></figure>
 <p>其中<code>Data Source=|DataDirectory|CompactDB.sdf</code>可得到相對路徑的App_Data\CompactDB.sdf  </p>
-<p><a href="https://1.bp.blogspot.com/-csbMF-FZkkY/VBiC7WrFk5I/AAAAAAAAJNM/N_krMRacyow/s1600/2014-09-17%2B02_23_09-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://1.bp.blogspot.com/-csbMF-FZkkY/VBiC7WrFk5I/AAAAAAAAJNM/N_krMRacyow/s1600/2014-09-17%2B02_23_09-Greenshot.jpg" alt></a></p>
+<p><a href="https://1.bp.blogspot.com/-csbMF-FZkkY/VBiC7WrFk5I/AAAAAAAAJNM/N_krMRacyow/s1600/2014-09-17%2B02_23_09-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://1.bp.blogspot.com/-csbMF-FZkkY/VBiC7WrFk5I/AAAAAAAAJNM/N_krMRacyow/s1600/2014-09-17%2B02_23_09-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 <h2 id="第三步：在App-Data中右鍵加入→新增項目→Sql-Server-資料庫"><a href="#第三步：在App-Data中右鍵加入→新增項目→Sql-Server-資料庫" class="headerlink" title="第三步：在App_Data中右鍵加入→新增項目→Sql Server 資料庫"></a>第三步：在App_Data中右鍵加入→新增項目→Sql Server 資料庫</h2><p>注意：這裡我將檔名改為.sdf檔，因為.sdf 很適合小型專案使用，不需要用到.mdf  </p>
-<p><a href="https://4.bp.blogspot.com/-PdLKruVk110/VBiC7TKW0TI/AAAAAAAAJNQ/Uy8oVtWTFKY/s1600/2014-09-17%2B02_25_11-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://4.bp.blogspot.com/-PdLKruVk110/VBiC7TKW0TI/AAAAAAAAJNQ/Uy8oVtWTFKY/s1600/2014-09-17%2B02_25_11-Greenshot.jpg" alt></a></p>
+<p><a href="https://4.bp.blogspot.com/-PdLKruVk110/VBiC7TKW0TI/AAAAAAAAJNQ/Uy8oVtWTFKY/s1600/2014-09-17%2B02_25_11-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://4.bp.blogspot.com/-PdLKruVk110/VBiC7TKW0TI/AAAAAAAAJNQ/Uy8oVtWTFKY/s1600/2014-09-17%2B02_25_11-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 <p>若你用使用MVC的CodeFirst讓DB檔案自己產生出來，這之後一定要記得將產生的DB檔加入至專案：<br>點選右上角顯示所有檔案→找到你的CompactDB.sdf→右鍵加入至專案 </p>
-<p><a href="https://3.bp.blogspot.com/-VPUidFCACLo/VBiC8MrDexI/AAAAAAAAJNk/Mu8SOe6g4D0/s1600/2014-09-17%2B02_26_04-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://3.bp.blogspot.com/-VPUidFCACLo/VBiC8MrDexI/AAAAAAAAJNk/Mu8SOe6g4D0/s1600/2014-09-17%2B02_26_04-Greenshot.jpg" alt></a></p>
+<p><a href="https://3.bp.blogspot.com/-VPUidFCACLo/VBiC8MrDexI/AAAAAAAAJNk/Mu8SOe6g4D0/s1600/2014-09-17%2B02_26_04-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://3.bp.blogspot.com/-VPUidFCACLo/VBiC8MrDexI/AAAAAAAAJNk/Mu8SOe6g4D0/s1600/2014-09-17%2B02_26_04-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 <h2 id="第四步：到你的Azure建立WebSites"><a href="#第四步：到你的Azure建立WebSites" class="headerlink" title="第四步：到你的Azure建立WebSites"></a>第四步：到你的Azure建立WebSites</h2><p>左下新增→接著如圖選擇建立網站  </p>
-<p><a href="https://1.bp.blogspot.com/-PCQxb6lyHZQ/VBiIyyO_qpI/AAAAAAAAJN4/cZZP-FtUahA/s1600/2014-09-17%2B02_51_13-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://1.bp.blogspot.com/-PCQxb6lyHZQ/VBiIyyO_qpI/AAAAAAAAJN4/cZZP-FtUahA/s1600/2014-09-17%2B02_51_13-Greenshot.jpg" alt></a></p>
+<p><a href="https://1.bp.blogspot.com/-PCQxb6lyHZQ/VBiIyyO_qpI/AAAAAAAAJN4/cZZP-FtUahA/s1600/2014-09-17%2B02_51_13-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://1.bp.blogspot.com/-PCQxb6lyHZQ/VBiIyyO_qpI/AAAAAAAAJN4/cZZP-FtUahA/s1600/2014-09-17%2B02_51_13-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 <h2 id="第五步：儲存連線字串至Azure-websites"><a href="#第五步：儲存連線字串至Azure-websites" class="headerlink" title="第五步：儲存連線字串至Azure websites"></a>第五步：儲存連線字串至Azure websites</h2><p>建好網站後，點選你的網站，點選上方設定，拉到下面，填入剛剛的連接字串，選擇”自訂”，按下方儲存。  </p>
-<p><a href="https://4.bp.blogspot.com/-4pcMGsaswSc/VBiIy7ttAUI/AAAAAAAAJN0/05jkhA66dPE/s1600/2014-09-17%2B02_53_53-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://4.bp.blogspot.com/-4pcMGsaswSc/VBiIy7ttAUI/AAAAAAAAJN0/05jkhA66dPE/s1600/2014-09-17%2B02_53_53-Greenshot.jpg" alt></a></p>
+<p><a href="https://4.bp.blogspot.com/-4pcMGsaswSc/VBiIy7ttAUI/AAAAAAAAJN0/05jkhA66dPE/s1600/2014-09-17%2B02_53_53-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://4.bp.blogspot.com/-4pcMGsaswSc/VBiIy7ttAUI/AAAAAAAAJN0/05jkhA66dPE/s1600/2014-09-17%2B02_53_53-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 <h2 id="第六步：下載發行設定檔"><a href="#第六步：下載發行設定檔" class="headerlink" title="第六步：下載發行設定檔"></a>第六步：下載發行設定檔</h2><p>到儀表板，點選下載發行設定檔，將其儲存在電腦中</p>
-<p><a href="https://3.bp.blogspot.com/-8IdBGmmLFck/VBiIy9wsA-I/AAAAAAAAJN8/zsJHWX112LI/s1600/2014-09-17%2B02_55_48-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://3.bp.blogspot.com/-8IdBGmmLFck/VBiIy9wsA-I/AAAAAAAAJN8/zsJHWX112LI/s1600/2014-09-17%2B02_55_48-Greenshot.jpg" alt></a></p>
+<p><a href="https://3.bp.blogspot.com/-8IdBGmmLFck/VBiIy9wsA-I/AAAAAAAAJN8/zsJHWX112LI/s1600/2014-09-17%2B02_55_48-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://3.bp.blogspot.com/-8IdBGmmLFck/VBiIy9wsA-I/AAAAAAAAJN8/zsJHWX112LI/s1600/2014-09-17%2B02_55_48-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 <h2 id="第七步：發行"><a href="#第七步：發行" class="headerlink" title="第七步：發行"></a>第七步：發行</h2><p>對你的專案按右鍵→發行→匯入→選到剛剛的設定檔→確定→發行</p>
-<p><a href="https://2.bp.blogspot.com/-eZbZi08Ibv8/VBiIz6WwzxI/AAAAAAAAJOM/H-cYk1uFFlE/s1600/2014-09-17%2B02_57_08-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://2.bp.blogspot.com/-eZbZi08Ibv8/VBiIz6WwzxI/AAAAAAAAJOM/H-cYk1uFFlE/s1600/2014-09-17%2B02_57_08-Greenshot.jpg" alt></a></p>
-<h3 id="發行成功！完成網址參考"><a href="#發行成功！完成網址參考" class="headerlink" title="發行成功！完成網址參考"></a>發行成功！<a href="http://websitewithdbforfree.azurewebsites.net/" target="_blank" rel="noopener">完成網址參考</a></h3><p><a href="https://4.bp.blogspot.com/-PRmNlwla-UA/VBiLkiYWj8I/AAAAAAAAJOY/ROfIeHFUTww/s1600/2014-09-17%2B03_10_20-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://4.bp.blogspot.com/-PRmNlwla-UA/VBiLkiYWj8I/AAAAAAAAJOY/ROfIeHFUTww/s1600/2014-09-17%2B03_10_20-Greenshot.jpg" alt></a></p>
+<p><a href="https://2.bp.blogspot.com/-eZbZi08Ibv8/VBiIz6WwzxI/AAAAAAAAJOM/H-cYk1uFFlE/s1600/2014-09-17%2B02_57_08-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://2.bp.blogspot.com/-eZbZi08Ibv8/VBiIz6WwzxI/AAAAAAAAJOM/H-cYk1uFFlE/s1600/2014-09-17%2B02_57_08-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
+<h3 id="發行成功！完成網址參考"><a href="#發行成功！完成網址參考" class="headerlink" title="發行成功！完成網址參考"></a>發行成功！<a href="http://websitewithdbforfree.azurewebsites.net/" target="_blank" rel="noopener">完成網址參考</a></h3><p><a href="https://4.bp.blogspot.com/-PRmNlwla-UA/VBiLkiYWj8I/AAAAAAAAJOY/ROfIeHFUTww/s1600/2014-09-17%2B03_10_20-Greenshot.jpg" target="_blank" rel="noopener"><img src="https://4.bp.blogspot.com/-PRmNlwla-UA/VBiLkiYWj8I/AAAAAAAAJOY/ROfIeHFUTww/s1600/2014-09-17%2B03_10_20-Greenshot.jpg" alt loading="lazy" decoding="async"></a></p>
 <p>希望有幫助到大家<strike>的錢包</strike>！</p>
 
       
@@ -1248,7 +1233,7 @@
 
     <footer id="footer" class="footer">
       <div class="footer-inner">
-        <div class="copyright">&copy; <span itemprop="copyrightYear">2026</span>
+        <div class="copyright">&copy; <span itemprop="copyrightYear">2027</span>
   <span class="with-love" id="animate">
     <i class="fa fa-user"></i>
   </span>
@@ -1303,17 +1288,6 @@
 
   
 
-<script type="text/javascript">
-  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
-    window.Promise = null;
-  }
-</script>
-
-
-
-
-
-  
 
 
 
@@ -1322,7 +1296,7 @@
 
 
 
-  
+
 
 
 
@@ -1340,36 +1314,15 @@
 
   
   
-    <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
-  
-
-  
-  
-    <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+    <script defer type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
   
 
 
   
 
 
-  <script type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/motion.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/utils.js?v=6.3.0"></script>
 
 
 
@@ -1377,22 +1330,22 @@
   
 
 
-  <script type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/affix.js?v=6.3.0"></script>
 
-  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
-
-
-
-  
-  <script type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
-<script type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
+  <script defer type="text/javascript" src="/js/src/schemes/pisces.js?v=6.3.0"></script>
 
 
 
   
+  <script defer type="text/javascript" src="/js/src/scrollspy.js?v=6.3.0"></script>
+<script defer type="text/javascript" src="/js/src/post-details.js?v=6.3.0"></script>
 
 
-  <script type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
+
+  
+
+
+  <script defer type="text/javascript" src="/js/src/bootstrap.js?v=6.3.0"></script>
 
 
 
@@ -1461,6 +1414,7 @@
   
 
   <script type="text/javascript">
+    window.addEventListener('DOMContentLoaded', function() {
     // Popup Window;
     var isfetched = false;
     var isXml = true;
@@ -1822,6 +1776,7 @@
         }
       }
     })();
+    });
   </script>
 
 
